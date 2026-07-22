@@ -1,0 +1,1361 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Impulsa UQRoo Cancún | Programas avalados por la UQRoo</title>
+<meta name="description" content="Diplomados, cursos, talleres y certificaciones CONOCER para profesionistas y emprendedores en Cancún. Avalado por la Universidad Autónoma del Estado de Quintana Roo. Especialízate sin dejar de trabajar.">
+
+<!-- ============================================================
+     TAG MANAGER Y PIXELES  ·  Reemplaza los IDs placeholder:
+       GTM-XXXX  →  tu contenedor de Google Tag Manager / GA4
+       FB-XXXX   →  tu ID de Meta (Facebook) Pixel
+       TT-XXXX   →  tu ID de TikTok Pixel
+     ============================================================ -->
+
+<!-- Google Analytics 4 (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=GTM-XXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'GTM-XXXX');
+</script>
+
+<!-- Meta Pixel (Facebook) -->
+<script>
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+  n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+  document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', 'FB-XXXX');
+  fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=FB-XXXX&ev=PageView&noscript=1" alt=""/></noscript>
+
+<!-- TikTok Pixel -->
+<script>
+  !function(w,d,t){w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];
+  ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie"];
+  ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};
+  for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);
+  ttq.instance=function(t){for(var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e};
+  ttq.load=function(e,n){var i="https://analytics.tiktok.com/i18n/pixel/events.js";ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=i,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};var o=d.createElement("script");o.type="text/javascript",o.async=!0,o.src=i+"?sdkid="+e+"&lib="+t;var a=d.getElementsByTagName("script")[0];a.parentNode.insertBefore(o,a)};
+  ttq.load('TT-XXXX');ttq.page();}(window,document,'ttq');
+</script>
+
+<!-- Helper único de conversión: dispara el mismo evento en GA4, Meta y TikTok -->
+<script>
+  function trackConversion(nombre, datos){
+    datos = datos || {};
+    try{ if(window.gtag) gtag('event', nombre, datos); }catch(e){}
+    try{ if(window.fbq) fbq('track', datos.fbEvent || 'Lead', datos); }catch(e){}
+    try{ if(window.ttq) ttq.track(datos.ttEvent || 'SubmitForm', datos); }catch(e){}
+  }
+</script>
+
+<style>
+  :root{
+    --verde-bosque:#0F3D24;
+    --verde-medio:#2C5E3F;
+    --dorado:#E8B923;
+    --dorado-oscuro:#c99e10;
+    --carbon:#2B2B2B;
+    --gris-suave:#f4f6f4;
+    --gris-linea:#e3e8e3;
+    --blanco:#ffffff;
+    --radio:12px;
+    --sombra:0 6px 20px rgba(15,61,36,.08);
+  }
+
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    color:var(--carbon);
+    background:var(--blanco);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block}
+  a{text-decoration:none;color:inherit}
+  ul{list-style:none}
+
+  .contenedor{width:100%;max-width:1180px;margin:0 auto;padding:0 20px}
+
+  h1,h2,h3{
+    font-weight:800;
+    letter-spacing:-.5px;
+    line-height:1.15;
+    color:var(--verde-bosque);
+  }
+  h1,h2{text-transform:uppercase}
+  h1{font-size:2rem}
+  h2{font-size:1.6rem}
+  h3{font-size:1.05rem;letter-spacing:0}
+  .dorado{color:var(--dorado)}
+
+  /* Botones */
+  .btn{
+    display:inline-block;
+    background:var(--dorado);
+    color:var(--verde-bosque);
+    font-weight:800;
+    padding:14px 26px;
+    border-radius:40px;
+    border:none;
+    cursor:pointer;
+    font-size:1rem;
+    text-align:center;
+    transition:background .2s ease,transform .1s ease;
+    box-shadow:0 4px 12px rgba(232,185,35,.35);
+  }
+  .btn:hover{background:var(--dorado-oscuro);transform:translateY(-1px)}
+  .btn-ghost{
+    background:transparent;color:var(--dorado);
+    border:2px solid var(--dorado);box-shadow:none;padding:10px 20px;
+  }
+  .btn-ghost:hover{background:var(--dorado);color:var(--verde-bosque)}
+  .btn-verde{background:var(--verde-bosque);color:var(--blanco);box-shadow:none}
+  .btn-verde:hover{background:var(--verde-medio)}
+  .btn-bloque{display:block;width:100%}
+  .btn-sm{padding:9px 18px;font-size:.85rem}
+
+  .microcopy{font-size:.82rem;color:var(--verde-medio);margin-top:10px}
+  .microcopy-claro{color:rgba(255,255,255,.7)}
+
+  .isotipo{width:40px;height:40px;flex-shrink:0}
+
+  /* ===== 1. HEADER ===== */
+  header.topbar{
+    background:var(--verde-bosque);
+    border-bottom:3px solid var(--dorado);
+    position:sticky;top:0;z-index:200;
+  }
+  .topbar .contenedor{
+    display:flex;align-items:center;gap:18px;
+    padding-top:12px;padding-bottom:12px;
+  }
+  .marca{display:flex;align-items:center;gap:10px}
+  .marca-texto{color:var(--blanco);font-weight:800;text-transform:uppercase;letter-spacing:.5px;line-height:1.1;font-size:.95rem}
+  .marca-texto small{display:block;font-weight:500;font-size:.68rem;color:var(--dorado);letter-spacing:1px}
+
+  .nav{display:none;align-items:center;gap:6px;margin-left:8px}
+  .nav-item{position:relative}
+  .nav-item > a,.nav-item > button{
+    background:none;border:none;cursor:pointer;font:inherit;
+    color:rgba(255,255,255,.9);font-weight:600;font-size:.9rem;
+    padding:10px 12px;border-radius:8px;display:flex;align-items:center;gap:5px;
+  }
+  .nav-item > a:hover,.nav-item > button:hover{color:var(--dorado);background:rgba(255,255,255,.05)}
+  .nav-item .caret{width:9px;height:9px;transition:transform .2s}
+  .nav-item.abierto .caret{transform:rotate(180deg)}
+  .submenu{
+    position:absolute;top:calc(100% + 6px);left:0;
+    background:var(--blanco);border-radius:12px;
+    box-shadow:0 12px 30px rgba(0,0,0,.18);
+    padding:14px;min-width:230px;display:none;
+    border-top:3px solid var(--dorado);
+  }
+  .nav-item.abierto .submenu{display:block}
+  .submenu h5{font-size:.7rem;text-transform:uppercase;letter-spacing:1px;color:var(--verde-medio);margin:8px 8px 4px}
+  .submenu a{display:block;padding:8px 8px;border-radius:8px;font-size:.88rem;color:var(--carbon)}
+  .submenu a:hover{background:var(--gris-suave);color:var(--verde-bosque)}
+
+  .buscador{display:none;align-items:center;margin-left:auto;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:40px;padding:6px 12px;gap:8px}
+  .buscador input{background:none;border:none;outline:none;color:var(--blanco);font-size:.85rem;width:130px}
+  .buscador input::placeholder{color:rgba(255,255,255,.55)}
+  .buscador svg{flex-shrink:0}
+  .header-cta{margin-left:auto}
+  .nav .header-cta{margin-left:0}
+  .topbar .btn{padding:10px 18px;font-size:.9rem;white-space:nowrap}
+
+  .menu-toggle{margin-left:auto;background:none;border:none;cursor:pointer;padding:6px;display:flex}
+  @media(min-width:1000px){
+    .nav{display:flex}
+    .buscador{display:flex}
+    .header-cta{margin-left:14px}
+    .menu-toggle{display:none}
+  }
+
+  /* Menú móvil */
+  .menu-movil{display:none;background:var(--verde-medio);padding:10px 20px 18px}
+  .menu-movil.abierto{display:block}
+  .menu-movil a,.menu-movil details summary{
+    display:block;color:var(--blanco);padding:10px 4px;font-size:.95rem;
+    border-bottom:1px solid rgba(255,255,255,.1);cursor:pointer;
+  }
+  .menu-movil details summary{list-style:none;font-weight:700}
+  .menu-movil details a{padding-left:18px;font-size:.88rem;color:rgba(255,255,255,.85);border:none}
+  @media(min-width:1000px){.menu-movil{display:none !important}}
+
+  /* ===== 2. HERO ===== */
+  .hero{background:var(--verde-bosque);color:var(--blanco);padding:48px 0 56px;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;right:-120px;bottom:-120px;width:340px;height:340px;border:2px solid rgba(232,185,35,.15);border-radius:50%}
+  .hero-grid{display:grid;grid-template-columns:1fr;gap:36px;position:relative;z-index:1}
+  .hero h1{color:var(--blanco);font-size:2.1rem;margin-bottom:16px}
+  .hero p.sub{font-size:1.1rem;color:rgba(255,255,255,.9);max-width:560px;margin-bottom:22px}
+  .badges{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+  .badge{display:inline-flex;align-items:center;gap:7px;background:rgba(232,185,35,.12);border:1px solid rgba(232,185,35,.45);color:var(--dorado);padding:7px 14px;border-radius:40px;font-size:.78rem;font-weight:700}
+
+  .form-lateral{background:var(--blanco);border-radius:16px;box-shadow:0 14px 40px rgba(0,0,0,.25);border-top:5px solid var(--dorado);padding:26px 24px}
+  .form-lateral h3{color:var(--verde-bosque);font-size:1.2rem;margin-bottom:4px}
+  .form-lateral .intro-form{font-size:.85rem;color:#555;margin-bottom:18px}
+  .campo{margin-bottom:14px}
+  .campo label{display:block;font-size:.8rem;font-weight:700;color:var(--verde-bosque);margin-bottom:5px}
+  .campo input,.campo select{width:100%;padding:12px 13px;border:1px solid #d5dcd5;border-radius:10px;font-size:.95rem;font-family:inherit;background:var(--blanco);color:var(--carbon)}
+  .campo input:focus,.campo select:focus{outline:none;border-color:var(--verde-medio);box-shadow:0 0 0 3px rgba(44,94,63,.12)}
+  .form-microcopy{text-align:center;font-size:.78rem;color:#666;margin-top:12px;display:flex;align-items:center;justify-content:center;gap:6px}
+  .exito{display:none;text-align:center;color:var(--verde-medio);font-weight:700;margin-top:12px;font-size:.9rem}
+
+  @media(min-width:900px){
+    .hero{padding:70px 0 80px}
+    .hero-grid{grid-template-columns:1.15fr .85fr;align-items:center;gap:48px}
+    .hero h1{font-size:3rem}
+  }
+
+  /* ===== 3. BANDA DE AVAL ===== */
+  .banda-aval{background:var(--dorado);color:var(--verde-bosque);text-align:center;padding:22px 0}
+  .banda-aval .contenedor{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap}
+  .banda-aval svg{flex-shrink:0}
+  .banda-aval p{font-weight:800;font-size:1.05rem;text-transform:uppercase;letter-spacing:.5px}
+  .banda-aval span{display:block;font-weight:500;font-size:.82rem;text-transform:none;letter-spacing:0}
+
+  /* ===== Franja de urgencia + contador ===== */
+  .urgencia{background:var(--verde-medio);color:#fff;padding:10px 0;text-align:center}
+  .urgencia .contenedor{display:flex;align-items:center;justify-content:center;gap:10px 16px;flex-wrap:wrap;font-size:.9rem}
+  .urgencia strong{color:var(--dorado)}
+  .contador{display:inline-flex;gap:6px;font-variant-numeric:tabular-nums}
+  .contador b{background:rgba(0,0,0,.25);border-radius:6px;padding:3px 7px;font-weight:800;min-width:34px;display:inline-block}
+  .contador small{font-size:.62rem;display:block;font-weight:500;opacity:.8;text-transform:uppercase;letter-spacing:.5px}
+
+  /* ===== Franja de prueba social ===== */
+  .prueba-social{background:var(--gris-suave);border-bottom:1px solid var(--gris-linea)}
+  .prueba-social .contenedor{display:grid;grid-template-columns:1fr;gap:16px;padding:22px 20px}
+  .ps-item{display:flex;align-items:center;gap:12px;justify-content:center;text-align:left}
+  .ps-item svg{flex-shrink:0}
+  .ps-item span{font-weight:700;color:var(--verde-bosque);font-size:.95rem}
+  @media(min-width:720px){.prueba-social .contenedor{grid-template-columns:repeat(3,1fr)}}
+
+  /* ===== Secciones ===== */
+  section.bloque{padding:60px 0}
+  .encabezado-seccion{text-align:center;max-width:680px;margin:0 auto 40px}
+  .encabezado-seccion h2{margin-bottom:12px}
+  .encabezado-seccion p{color:#555}
+
+  /* ===== 4. INTRO + VIDEO ===== */
+  .intro-grid{display:grid;grid-template-columns:1fr;gap:34px;align-items:center}
+  .video-placeholder{
+    position:relative;background:var(--verde-bosque);border-radius:16px;aspect-ratio:16/9;
+    display:flex;align-items:center;justify-content:center;overflow:hidden;box-shadow:var(--sombra);
+  }
+  .video-placeholder::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(45deg,rgba(255,255,255,.02) 0 12px,transparent 12px 24px)}
+  .play{width:74px;height:74px;background:var(--dorado);border-radius:50%;display:flex;align-items:center;justify-content:center;position:relative;z-index:1;cursor:pointer}
+  .video-cap{position:absolute;bottom:14px;left:16px;color:rgba(255,255,255,.7);font-size:.78rem;z-index:1}
+  .intro-texto h2{margin-bottom:14px}
+  .intro-texto p{color:#555;margin-bottom:14px}
+  @media(min-width:860px){.intro-grid{grid-template-columns:1fr 1fr;gap:48px}}
+
+  /* ===== 5. PASOS ===== */
+  .proceso{background:var(--gris-suave)}
+  .pasos{display:grid;grid-template-columns:1fr;gap:26px;counter-reset:paso}
+  .paso{text-align:center}
+  .paso .num{counter-increment:paso;width:64px;height:64px;margin:0 auto 16px;background:var(--dorado);color:var(--verde-bosque);border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.6rem}
+  .paso .num::before{content:counter(paso)}
+  .paso h3{color:var(--verde-bosque);margin-bottom:6px}
+  .paso p{font-size:.9rem;color:#555;max-width:280px;margin:0 auto}
+  @media(min-width:700px){.pasos{grid-template-columns:repeat(3,1fr)}}
+
+  /* ===== 6. TIPOS DE PROGRAMA ===== */
+  .grid-tipos{display:grid;grid-template-columns:1fr;gap:22px}
+  .tarjeta-tipo{background:var(--blanco);border:1px solid var(--gris-linea);border-radius:var(--radio);padding:28px 24px;box-shadow:var(--sombra);display:flex;flex-direction:column;gap:12px}
+  .icono-circulo{width:56px;height:56px;background:var(--verde-bosque);border-radius:50%;display:flex;align-items:center;justify-content:center}
+  .tarjeta-tipo h3{color:var(--verde-bosque);font-size:1.2rem}
+  .tarjeta-tipo p{font-size:.92rem;color:#555;flex:1}
+  .tarjeta-tipo a{color:var(--verde-medio);font-weight:700;font-size:.9rem;display:inline-flex;align-items:center;gap:6px}
+  .tarjeta-tipo a:hover{color:var(--dorado)}
+  @media(min-width:820px){.grid-tipos{grid-template-columns:repeat(3,1fr)}}
+
+  /* ===== 7. OFERTA ACADÉMICA ===== */
+  .oferta{background:var(--gris-suave)}
+  .filtros{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:34px}
+  .filtro-btn{background:var(--blanco);border:1.5px solid var(--gris-linea);color:var(--verde-bosque);font-weight:700;font-size:.85rem;padding:9px 18px;border-radius:40px;cursor:pointer;transition:all .15s}
+  .filtro-btn:hover{border-color:var(--dorado)}
+  .filtro-btn.activo{background:var(--verde-bosque);color:var(--blanco);border-color:var(--verde-bosque)}
+  .grupo-titulo{grid-column:1/-1;margin:14px 0 2px;display:flex;align-items:center;gap:12px}
+  .grupo-titulo h3{color:var(--verde-bosque);font-size:1.25rem;text-transform:uppercase;letter-spacing:.5px}
+  .grupo-titulo .linea{flex:1;height:2px;background:var(--gris-linea)}
+  .grid-oferta{display:grid;grid-template-columns:1fr;gap:20px}
+  .tarjeta-prog{background:var(--blanco);border:1px solid var(--gris-linea);border-radius:var(--radio);box-shadow:var(--sombra);display:flex;flex-direction:column;overflow:hidden}
+  .tarjeta-prog .barra{height:6px}
+  .barra-dip{background:var(--verde-bosque)}
+  .barra-cur{background:var(--verde-medio)}
+  .barra-con{background:var(--dorado)}
+  .tarjeta-prog .cuerpo{padding:22px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+  .etiqueta-tipo{align-self:flex-start;font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.6px;padding:4px 11px;border-radius:40px}
+  .et-dip{background:rgba(15,61,36,.1);color:var(--verde-bosque)}
+  .et-cur{background:rgba(44,94,63,.12);color:var(--verde-medio)}
+  .et-con{background:rgba(232,185,35,.18);color:var(--dorado-oscuro)}
+  .tarjeta-prog h4{color:var(--verde-bosque);font-size:1.08rem;font-weight:800;line-height:1.25}
+  .depto{font-size:.82rem;color:#777}
+  .meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:2px}
+  .meta span{display:inline-flex;align-items:center;gap:5px;font-size:.78rem;color:var(--carbon);background:var(--gris-suave);padding:4px 10px;border-radius:6px}
+  .meta svg{flex-shrink:0}
+  .costo{font-weight:800;color:var(--verde-bosque);font-size:1.05rem;margin-top:4px}
+  .costo small{font-weight:500;color:#888;font-size:.72rem;display:block}
+  .costo + .msi{margin-top:-4px}
+  .msi{font-size:.76rem;color:var(--verde-medio);font-weight:700;display:flex;align-items:center;gap:5px}
+  .msi::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--dorado);flex-shrink:0}
+  .acciones{display:flex;flex-direction:column;gap:8px;margin-top:auto;padding-top:6px}
+  .btn-inscribir{background:var(--dorado);color:var(--verde-bosque)}
+  @media(min-width:420px){.acciones{flex-direction:row}.acciones .btn{flex:1}}
+  @media(min-width:700px){.grid-oferta{grid-template-columns:repeat(2,1fr)}}
+  @media(min-width:1000px){.grid-oferta{grid-template-columns:repeat(3,1fr)}}
+
+  /* ===== 8. TESTIMONIOS ===== */
+  .testimonios{background:var(--verde-bosque)}
+  .testimonios .encabezado-seccion h2{color:var(--blanco)}
+  .testimonios .encabezado-seccion p{color:rgba(255,255,255,.8)}
+  .grid-test{display:grid;grid-template-columns:1fr;gap:22px}
+  .tarjeta-test{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:var(--radio);padding:26px 22px;color:var(--blanco)}
+  .estrellas{color:var(--dorado);font-size:.9rem;letter-spacing:2px;margin-bottom:12px}
+  .tarjeta-test p.cita{font-style:italic;color:rgba(255,255,255,.92);margin-bottom:18px}
+  .persona{display:flex;align-items:center;gap:12px}
+  .foto-placeholder{width:48px;height:48px;border-radius:50%;background:var(--verde-medio);border:2px solid var(--dorado);flex-shrink:0;display:flex;align-items:center;justify-content:center;color:var(--dorado);font-weight:800}
+  .persona .datos strong{display:block;font-size:.95rem;color:var(--blanco)}
+  .persona .datos span{font-size:.8rem;color:var(--dorado)}
+  @media(min-width:760px){.grid-test{grid-template-columns:repeat(3,1fr)}}
+
+  /* ===== 9. EMPRESAS ===== */
+  .empresas{background:var(--verde-medio);color:var(--blanco)}
+  .empresas-grid{display:grid;grid-template-columns:1fr;gap:34px;align-items:center}
+  .empresas h2{color:var(--blanco)}
+  .empresas p.lead{color:rgba(255,255,255,.9);margin:14px 0 20px}
+  .empresas ul.ventajas{display:grid;grid-template-columns:1fr;gap:12px;margin-bottom:24px}
+  .empresas ul.ventajas li{display:flex;align-items:center;gap:10px;font-size:.95rem;color:rgba(255,255,255,.95)}
+  .empresas ul.ventajas svg{flex-shrink:0}
+  @media(min-width:840px){.empresas-grid{grid-template-columns:1.2fr .8fr}.empresas ul.ventajas{grid-template-columns:1fr 1fr}}
+
+  /* ===== 10. DESCARGA CATÁLOGO / BOLETÍN ===== */
+  .conversion{background:var(--gris-suave)}
+  .caja-descarga{max-width:720px;margin:0 auto;background:var(--blanco);border-radius:16px;box-shadow:var(--sombra);border-top:5px solid var(--dorado);padding:36px 30px;text-align:center}
+  .caja-descarga h2{margin-bottom:10px}
+  .caja-descarga p{color:#555;margin-bottom:24px}
+  .form-inline{display:flex;flex-direction:column;gap:12px;max-width:480px;margin:0 auto}
+  .form-inline input{padding:13px 14px;border:1px solid #d5dcd5;border-radius:10px;font-size:1rem;font-family:inherit}
+  .form-inline input:focus{outline:none;border-color:var(--verde-medio);box-shadow:0 0 0 3px rgba(44,94,63,.12)}
+  @media(min-width:560px){.form-inline{flex-direction:row}.form-inline input{flex:1}}
+
+  /* ===== 11. FOOTER ===== */
+  footer{background:var(--carbon);color:rgba(255,255,255,.8);padding:52px 0 26px}
+  .footer-grid{display:grid;grid-template-columns:1fr;gap:30px;margin-bottom:30px}
+  footer h4{color:var(--blanco);text-transform:uppercase;font-size:.85rem;letter-spacing:1px;margin-bottom:14px}
+  footer p,footer li{font-size:.88rem;line-height:1.9}
+  footer a:hover{color:var(--dorado)}
+  .redes{display:flex;gap:12px;margin-top:8px}
+  .redes a{width:38px;height:38px;border:1px solid rgba(255,255,255,.2);border-radius:50%;display:flex;align-items:center;justify-content:center;transition:border-color .2s,background .2s}
+  .redes a:hover{border-color:var(--dorado);background:rgba(232,185,35,.12)}
+  .footer-aval{border-top:1px solid rgba(255,255,255,.15);padding-top:22px;text-align:center;font-size:.9rem;color:rgba(255,255,255,.7)}
+  .footer-aval strong{color:var(--dorado)}
+  .legal{text-align:center;font-size:.75rem;color:rgba(255,255,255,.4);margin-top:14px}
+  .legal a{text-decoration:underline}
+  @media(min-width:720px){.footer-grid{grid-template-columns:2fr 1fr 1fr 1fr}}
+
+  /* ===== 12. WHATSAPP FLOTANTE ===== */
+  .wa-flotante{position:fixed;right:18px;bottom:18px;z-index:300;width:58px;height:58px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.28);transition:transform .15s}
+  .wa-flotante:hover{transform:scale(1.06)}
+
+  .oculto{display:none !important}
+
+  /* ===== MODAL LOGIN ===== */
+  .modal-overlay{
+    position:fixed;inset:0;z-index:500;
+    background:rgba(15,61,36,.72);
+    display:none;align-items:center;justify-content:center;
+    padding:20px;
+  }
+  .modal-overlay.abierto{display:flex}
+  .modal-login{
+    background:var(--blanco);
+    width:100%;max-width:880px;
+    border-radius:16px;overflow:hidden;
+    box-shadow:0 20px 60px rgba(0,0,0,.35);
+    display:grid;grid-template-columns:1fr;
+    position:relative;
+    max-height:calc(100vh - 40px);
+    overflow-y:auto;
+  }
+  .modal-cerrar{
+    position:absolute;top:14px;right:14px;z-index:3;
+    width:38px;height:38px;border-radius:50%;
+    background:rgba(255,255,255,.15);border:none;cursor:pointer;
+    display:flex;align-items:center;justify-content:center;transition:background .15s;
+  }
+  .modal-cerrar:hover{background:rgba(255,255,255,.3)}
+  @media(min-width:760px){
+    .modal-cerrar{background:var(--gris-suave)}
+    .modal-cerrar:hover{background:var(--gris-linea)}
+  }
+
+  /* Columna branding */
+  .login-brand{
+    background:var(--verde-bosque);color:var(--blanco);
+    padding:30px 26px;text-align:center;
+    display:flex;flex-direction:column;align-items:center;gap:10px;
+  }
+  .login-brand .isotipo{width:56px;height:56px}
+  .login-brand h2{color:var(--blanco);font-size:1.5rem;text-transform:none;letter-spacing:0;margin-top:6px}
+  .login-brand .marca-sub{color:var(--dorado);font-weight:700;font-size:.95rem}
+  .login-brand .aval{margin-top:auto;font-size:.75rem;color:rgba(199,222,205,.85);line-height:1.5;padding-top:14px}
+
+  /* Columna formulario */
+  .login-form{padding:34px 30px}
+  .login-form h1{font-size:1.6rem;text-transform:none;letter-spacing:0;margin-bottom:6px}
+  .login-form .sub-form{color:#555;font-size:.92rem;margin-bottom:22px}
+  .login-form .campo{margin-bottom:16px}
+  .campo-pass{position:relative}
+  .campo-pass input{padding-right:44px}
+  .toggle-ojo{position:absolute;right:8px;top:29px;background:none;border:none;cursor:pointer;padding:6px;display:flex;color:var(--verde-medio)}
+  .error-msg{color:#c0392b;font-size:.78rem;margin-top:5px;display:none}
+  .campo.invalido .error-msg{display:block}
+  .campo.invalido input{border-color:#c0392b}
+
+  .fila-opciones{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:20px;flex-wrap:wrap}
+  .recordarme{display:flex;align-items:center;gap:7px;font-size:.85rem;color:var(--carbon);cursor:pointer}
+  .recordarme input{width:16px;height:16px;accent-color:var(--verde-bosque);cursor:pointer}
+  .link-dorado{color:var(--dorado-oscuro);font-weight:700;font-size:.85rem}
+  .link-dorado:hover{text-decoration:underline}
+
+  .separador{display:flex;align-items:center;gap:12px;margin:22px 0;color:#999;font-size:.8rem}
+  .separador::before,.separador::after{content:"";flex:1;height:1px;background:var(--gris-linea)}
+
+  .btn-social{
+    display:flex;align-items:center;justify-content:center;gap:10px;width:100%;
+    background:var(--blanco);border:1.5px solid var(--gris-linea);color:var(--carbon);
+    font-weight:700;font-size:.92rem;padding:12px;border-radius:10px;cursor:pointer;
+    margin-bottom:12px;transition:border-color .15s,background .15s;font-family:inherit;
+  }
+  .btn-social:hover{border-color:var(--verde-medio);background:var(--gris-suave)}
+
+  .login-pie{text-align:center;font-size:.85rem;color:#555;margin-top:20px;border-top:1px solid var(--gris-linea);padding-top:18px}
+
+  .aviso-portal{display:none;background:var(--gris-suave);border:1px solid var(--gris-linea);border-left:4px solid var(--dorado);border-radius:8px;padding:16px;margin-bottom:18px;font-size:.88rem;color:var(--carbon)}
+  .aviso-portal.visible{display:block}
+  .aviso-portal .btn{margin-top:12px;padding:10px 18px;font-size:.85rem;display:inline-flex;align-items:center;gap:8px}
+
+  :focus-visible{outline:2px solid var(--dorado);outline-offset:2px}
+
+  @media(min-width:760px){
+    .modal-login{grid-template-columns:45% 55%}
+    .login-brand{padding:40px 30px;text-align:center;justify-content:center}
+    .login-brand h2{font-size:1.8rem}
+    .login-form{padding:44px 40px}
+  }
+</style>
+</head>
+<body id="top">
+
+<!-- ===== 1. HEADER ===== -->
+<header class="topbar">
+  <div class="contenedor">
+    <a class="marca" href="#top" aria-label="Impulsa UQRoo, inicio">
+      <span class="marca-texto">Impulsa UQRoo</span>
+    </a>
+
+    <nav class="nav" aria-label="Principal">
+      <div class="nav-item" id="nav-explorar">
+        <button aria-haspopup="true" onclick="toggleMenu('nav-explorar')">Explorar
+          <svg class="caret" viewBox="0 0 10 6" fill="none"><path d="M1 1l4 4 4-4" stroke="#E8B923" stroke-width="1.6"/></svg>
+        </button>
+        <div class="submenu">
+          <h5>Por tipo de programa</h5>
+          <a href="#diplomados-grupo">Diplomados</a>
+          <a href="#oferta">Cursos y talleres</a>
+          <a href="#oferta">Certificaciones CONOCER</a>
+          <h5>Por área</h5>
+          <a href="#oferta">Ciencias Administrativas y Negocios</a>
+          <a href="#oferta">Ciencias Sociales y Humanidades</a>
+          <a href="#oferta">Ciencias de la Salud e Ingeniería</a>
+        </div>
+      </div>
+      <div class="nav-item"><a href="#empresas">Empresas</a></div>
+    </nav>
+
+    <form class="buscador" role="search" onsubmit="return buscarPrograma(event)">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="#E8B923" stroke-width="2"/><path d="M20 20l-3-3" stroke="#E8B923" stroke-width="2"/></svg>
+      <input type="search" id="buscadorInput" placeholder="Buscar programa" aria-label="Buscar programa">
+    </form>
+
+    <a href="#asesoria" class="btn header-cta" style="display:inline-flex;align-items:center;gap:8px">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="#0F3D24" stroke-width="2"/><path d="M4 7l8 6 8-6" stroke="#0F3D24" stroke-width="2"/></svg>
+      Contáctanos
+    </a>
+
+    <button class="menu-toggle" aria-label="Abrir menú" onclick="toggleMovil()">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h16M4 17h16" stroke="#E8B923" stroke-width="2"/></svg>
+    </button>
+  </div>
+
+  <!-- Menú móvil -->
+  <div class="menu-movil" id="menuMovil">
+    <details>
+      <summary>Explorar</summary>
+      <a href="#diplomados-grupo" onclick="toggleMovil()">Diplomados</a>
+      <a href="#oferta" onclick="toggleMovil()">Cursos y talleres</a>
+      <a href="#oferta" onclick="toggleMovil()">Certificaciones CONOCER</a>
+    </details>
+    <a href="#empresas" onclick="toggleMovil()">Empresas</a>
+    <a href="#contacto" onclick="toggleMovil()">Solicita informes</a>
+  </div>
+</header>
+
+<!-- ===== 2. HERO ===== -->
+<section class="hero">
+  <div class="contenedor hero-grid">
+    <div>
+      <h1>Sube tu perfil profesional <span class="dorado">sin dejar de trabajar</span></h1>
+      <p class="sub">Diplomados, cursos, talleres y certificaciones con constancia avalada por la Universidad Autónoma del Estado de Quintana Roo. Formación práctica, para profesionistas y emprendedores de Cancún.</p>
+      <div class="badges">
+        <span class="badge">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M12 2l7 3v6c0 4.5-3 8.3-7 9.5C8 19.3 5 15.5 5 11V5l7-3z" stroke="#E8B923" stroke-width="1.8"/><path d="M9 12l2 2 4-4" stroke="#E8B923" stroke-width="2"/></svg>
+          Constancia con aval UQRoo
+        </span>
+        <span class="badge">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="4" stroke="#E8B923" stroke-width="1.8"/><path d="M5 20c0-3.5 3-6 7-6s7 2.5 7 6" stroke="#E8B923" stroke-width="1.8"/></svg>
+          Profesores universitarios
+        </span>
+        <span class="badge">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#E8B923" stroke-width="1.8"/><path d="M12 7v5l3 2" stroke="#E8B923" stroke-width="2"/></svg>
+          Horarios flexibles
+        </span>
+      </div>
+      <a href="#contacto" class="btn">Solicita informes</a>
+      <p class="microcopy microcopy-claro">Sin costo por informarte · Respuesta en menos de 24 horas hábiles</p>
+    </div>
+
+    <div class="form-lateral" id="asesoria">
+      <h3>Solicita asesoría personalizada</h3>
+      <p class="intro-form">Un asesor te ayuda a elegir el programa ideal para tus objetivos.</p>
+      <form id="formLead" onsubmit="return enviarLead(event)" novalidate>
+        <div class="campo"><label for="h-nombre">Nombre completo</label><input type="text" id="h-nombre" name="nombre" placeholder="Tu nombre" required autocomplete="name"></div>
+        <div class="campo"><label for="h-correo">Correo electrónico</label><input type="email" id="h-correo" name="correo" placeholder="tucorreo@ejemplo.com" required autocomplete="email"></div>
+        <div class="campo"><label for="h-tel">Teléfono / WhatsApp</label><input type="tel" id="h-tel" name="telefono" placeholder="998 000 0000" required autocomplete="tel"></div>
+        <div class="campo"><label for="h-prog">Programa de interés</label>
+          <select id="h-prog" name="programa" required>
+            <option value="" disabled selected>Selecciona una opción</option>
+            <option>Diplomados</option>
+            <option>Cursos y talleres</option>
+            <option>Certificaciones CONOCER</option>
+            <option>Aún no lo decido</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-bloque">Solicitar asesoría</button>
+        <p class="form-microcopy">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><rect x="5" y="11" width="14" height="9" rx="2" stroke="#2C5E3F" stroke-width="1.8"/><path d="M8 11V8a4 4 0 018 0v3" stroke="#2C5E3F" stroke-width="1.8"/></svg>
+          Tus datos están seguros. No compartimos tu información.
+        </p>
+      </form>
+      <p style="text-align:center;margin-top:16px;font-size:.9rem;color:var(--carbon)">¿Ya te decidiste? <a href="#oferta" class="link-dorado" style="font-size:.9rem">Inscríbete ahora →</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FRANJA DE PRUEBA SOCIAL ===== -->
+<div class="prueba-social">
+  <div class="contenedor">
+    <div class="ps-item">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="9" r="5" stroke="#0F3D24" stroke-width="1.8"/><path d="M9 13l-1 8 4-2 4 2-1-8" stroke="#E8B923" stroke-width="1.8" stroke-linejoin="round"/></svg>
+      <span>Programa de la UQRoo</span>
+    </div>
+    <div class="ps-item">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="16" height="16" rx="2" stroke="#0F3D24" stroke-width="1.8"/><path d="M8 12l3 3 5-6" stroke="#E8B923" stroke-width="2"/></svg>
+      <span>Constancia con validez oficial</span>
+    </div>
+    <div class="ps-item">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#0F3D24" stroke-width="1.8"/><path d="M12 7v5l3 2" stroke="#E8B923" stroke-width="2"/></svg>
+      <span>Modalidad flexible para quien trabaja</span>
+    </div>
+  </div>
+</div>
+
+<!-- ===== 4. INTRO + VIDEO ===== -->
+<section class="bloque">
+  <div class="contenedor intro-grid">
+    <div class="video-placeholder" role="img" aria-label="Espacio reservado para video de presentación">
+      <div class="play" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="#0F3D24"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+      <span class="video-cap">Video de presentación (placeholder)</span>
+    </div>
+    <div class="intro-texto">
+      <h2>Formación continua <span class="dorado">que sí se aplica</span></h2>
+      <p>Creamos programas cortos y prácticos para que los profesionistas y emprendedores de Cancún sigan creciendo sin pausar su carrera. Aprendes con profesores universitarios y llevas a tu trabajo lo aprendido desde el primer módulo.</p>
+      <p>Cada programa concluye con una constancia avalada por la Universidad Autónoma del Estado de Quintana Roo, un respaldo real que fortalece tu currículum.</p>
+      <a href="#oferta" class="btn btn-verde">Ver oferta académica</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 5. PASOS ===== -->
+<section class="bloque proceso">
+  <div class="contenedor">
+    <div class="encabezado-seccion">
+      <h2>Comienza tu proceso de <span class="dorado">aprendizaje</span></h2>
+      <p>Tres pasos para obtener tu constancia con aval universitario.</p>
+    </div>
+    <div class="pasos">
+      <div class="paso"><div class="num"></div><h3>Elige tu programa</h3><p>Explora la oferta y solicita informes del diplomado, curso o certificación que impulsa tu perfil.</p></div>
+      <div class="paso"><div class="num"></div><h3>Inscríbete</h3><p>Un asesor resuelve tus dudas, aparta tu lugar y comienza en la fecha disponible.</p></div>
+      <div class="paso"><div class="num"></div><h3>Certifícate con aval UQRoo</h3><p>Concluye el programa y recibe tu constancia avalada por la UQRoo para tu CV.</p></div>
+    </div>
+    <div style="text-align:center;margin-top:40px"><a href="#contacto" class="btn">Quiero empezar</a></div>
+  </div>
+</section>
+
+<!-- ===== 6. TIPOS DE PROGRAMA ===== -->
+<section class="bloque">
+  <div class="contenedor">
+    <div class="encabezado-seccion">
+      <h2>Elige el tipo de <span class="dorado">programa</span></h2>
+      <p>Formatos pensados para distintos objetivos y tiempos.</p>
+    </div>
+    <div class="grid-tipos">
+      <div class="tarjeta-tipo">
+        <div class="icono-circulo"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M4 6h16v12H4z" stroke="#E8B923" stroke-width="2"/><path d="M4 10h16" stroke="#E8B923" stroke-width="2"/></svg></div>
+        <h3>Diplomados</h3>
+        <p>Programas de especialización de 120 horas para profundizar en un área y dar el salto profesional.</p>
+        <a href="#diplomados-grupo">Ver diplomados →</a>
+      </div>
+      <div class="tarjeta-tipo">
+        <div class="icono-circulo"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M12 3l9 5-9 5-9-5 9-5z" stroke="#E8B923" stroke-width="2" stroke-linejoin="round"/><path d="M7 11v4c0 1 2.2 2.5 5 2.5s5-1.5 5-2.5v-4" stroke="#E8B923" stroke-width="2"/></svg></div>
+        <h3>Cursos y talleres</h3>
+        <p>Formación breve y práctica sobre temas fiscales, financieros, legales y de negocio para aplicar de inmediato.</p>
+        <a href="#oferta">Ver cursos y talleres →</a>
+      </div>
+      <div class="tarjeta-tipo">
+        <div class="icono-circulo"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="9" r="5" stroke="#E8B923" stroke-width="2"/><path d="M9 13l-1 8 4-2 4 2-1-8" stroke="#E8B923" stroke-width="2" stroke-linejoin="round"/></svg></div>
+        <h3>Certificaciones CONOCER</h3>
+        <p>Certifica tus competencias con estándares oficiales reconocidos a nivel nacional.</p>
+        <a href="#oferta">Ver certificaciones →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 7. OFERTA ACADÉMICA ===== -->
+<section class="bloque oferta" id="oferta">
+  <div class="contenedor">
+    <div class="encabezado-seccion">
+      <h2>Oferta <span class="dorado">académica</span></h2>
+      <p>Filtra por tipo de programa y encuentra el que impulsa tu perfil.</p>
+    </div>
+
+    <div class="filtros" role="tablist" aria-label="Filtrar oferta">
+      <button class="filtro-btn activo" data-filtro="todos" onclick="filtrar('todos',this)">Todos</button>
+      <button class="filtro-btn" data-filtro="dip" onclick="filtrar('dip',this)">Diplomados</button>
+      <button class="filtro-btn" data-filtro="cur" onclick="filtrar('cur',this)">Cursos y talleres</button>
+      <button class="filtro-btn" data-filtro="con" onclick="filtrar('con',this)">Certificaciones CONOCER</button>
+    </div>
+
+    <div class="grid-oferta" id="gridOferta">
+
+      <!-- ===== DIPLOMADOS ===== -->
+      <div class="grupo-titulo grupo" data-grupo="dip" id="diplomados-grupo"><h3>Diplomados</h3><div class="linea"></div></div>
+
+      <article class="tarjeta-prog prog" data-tipo="dip">
+        <div class="barra barra-dip"></div>
+        <div class="cuerpo">
+          <span class="etiqueta-tipo et-dip">Diplomado</span>
+          <h4>Marketing e Innovación de Negocios en Plataformas Digitales</h4>
+          <p class="depto">Ciencias Administrativas y Negocios</p>
+          <div class="meta"><span>⏱ 120 horas</span><span>💻 En línea</span></div>
+          <p class="depto">Dirigido a egresados de Mercadotecnia y Negocios.</p>
+          <p class="costo">$8,000 <small>Inversión total</small></p>
+          <p class="msi">3 meses sin intereses disponibles</p>
+          <div class="acciones">
+            <a href="#contacto" class="btn btn-ghost btn-sm">Más información</a>
+            <a class="btn btn-inscribir btn-sm btn-checkout" data-checkout="https://mpago.la/PLACEHOLDER-marketing-innovacion" data-prog="Marketing e Innovación de Negocios en Plataformas Digitales">Inscribirme</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="tarjeta-prog prog" data-tipo="dip">
+        <div class="barra barra-dip"></div>
+        <div class="cuerpo">
+          <span class="etiqueta-tipo et-dip">Diplomado</span>
+          <h4>Turismo Internacional y Gestión Hotelera</h4>
+          <p class="depto">Ciencias Administrativas y Negocios</p>
+          <div class="meta"><span>⏱ 120 horas</span><span>💻 En línea</span></div>
+          <p class="depto">Dirigido a egresados de Administración Hotelera.</p>
+          <p class="costo">$8,000 <small>Inversión total</small></p>
+          <p class="msi">3 meses sin intereses disponibles</p>
+          <div class="acciones">
+            <a href="#contacto" class="btn btn-ghost btn-sm">Más información</a>
+            <a class="btn btn-inscribir btn-sm btn-checkout" data-checkout="https://mpago.la/PLACEHOLDER-turismo-hotelera" data-prog="Turismo Internacional y Gestión Hotelera">Inscribirme</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="tarjeta-prog prog" data-tipo="dip">
+        <div class="barra barra-dip"></div>
+        <div class="cuerpo">
+          <span class="etiqueta-tipo et-dip">Diplomado</span>
+          <h4>Emprendimiento y Liderazgo (Ellas Facturan)</h4>
+          <p class="depto">Ciencias Administrativas y Negocios</p>
+          <div class="meta"><span>⏱ 120 horas</span><span>🏛 Presencial</span></div>
+          <p class="depto">Dirigido a mujeres emprendedoras.</p>
+          <p class="costo">$8,000 <small>Inversión total</small></p>
+          <p class="msi">3 meses sin intereses disponibles</p>
+          <div class="acciones">
+            <a href="#contacto" class="btn btn-ghost btn-sm">Más información</a>
+            <a class="btn btn-inscribir btn-sm btn-checkout" data-checkout="https://mpago.la/PLACEHOLDER-ellas-facturan" data-prog="Emprendimiento y Liderazgo (Ellas Facturan)">Inscribirme</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="tarjeta-prog prog" data-tipo="dip">
+        <div class="barra barra-dip"></div>
+        <div class="cuerpo">
+          <span class="etiqueta-tipo et-dip">Diplomado</span>
+          <h4>Derecho Constitucional, Amparo e Impugnaciones</h4>
+          <p class="depto">Ciencias Sociales y Humanidades</p>
+          <div class="meta"><span>⏱ 120 horas</span><span>💻 En línea</span></div>
+          <p class="depto">Dirigido a egresados de Derecho.</p>
+          <p class="costo">$8,000 <small>Inversión total</small></p>
+          <p class="msi">3 meses sin intereses disponibles</p>
+          <div class="acciones">
+            <a href="#contacto" class="btn btn-ghost btn-sm">Más información</a>
+            <a class="btn btn-inscribir btn-sm btn-checkout" data-checkout="https://mpago.la/PLACEHOLDER-derecho-constitucional" data-prog="Derecho Constitucional, Amparo e Impugnaciones">Inscribirme</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="tarjeta-prog prog" data-tipo="dip">
+        <div class="barra barra-dip"></div>
+        <div class="cuerpo">
+          <span class="etiqueta-tipo et-dip">Diplomado</span>
+          <h4>Fundamentos de Redes y Conectividad</h4>
+          <p class="depto">Ciencias de la Salud e Ingeniería</p>
+          <div class="meta"><span>⏱ 120 horas</span><span>💻 En línea</span></div>
+          <p class="depto">Dirigido a egresados de Ingeniería en Redes.</p>
+          <p class="costo">$8,000 <small>Inversión total</small></p>
+          <p class="msi">3 meses sin intereses disponibles</p>
+          <div class="acciones">
+            <a href="#contacto" class="btn btn-ghost btn-sm">Más información</a>
+            <a class="btn btn-inscribir btn-sm btn-checkout" data-checkout="https://mpago.la/PLACEHOLDER-redes-conectividad" data-prog="Fundamentos de Redes y Conectividad">Inscribirme</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- ===== CURSOS Y TALLERES ===== -->
+      <div class="grupo-titulo grupo" data-grupo="cur"><h3>Cursos y talleres</h3><div class="linea"></div></div>
+
+      <article class="tarjeta-prog prog" data-tipo="cur">
+        <div class="barra barra-cur"></div>
+        <div class="cuerpo">
+          <span class="etiqueta-tipo et-cur">Curso / Taller</span>
+          <h4>Storytelling: Crea la historia de tu marca</h4>
+          <p class="depto">Ciencias Administrativas y Negocios</p>
+          <div class="meta"><span>⏱ 20 horas</span><span>💻 En línea o presencial</span></div>
+          <p class="costo">Consulta costo</p>
+          <div class="acciones">
+            <a href="#contacto" class="btn btn-ghost btn-sm">Más información</a>
+            <a class="btn btn-inscribir btn-sm btn-checkout" data-checkout="https://mpago.la/PLACEHOLDER-storytelling" data-prog="Storytelling: Crea la historia de tu marca">Inscribirme</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="tarjeta-prog prog" data-tipo="cur">
+        <div class="barra barra-cur"></div>
+        <div class="cuerpo">
+          <span class="etiqueta-tipo et-cur">Curso / Taller</span>
+          <h4>Diseño de Modelos de Negocio</h4>
+          <p class="depto">Ciencias Administrativas y Negocios</p>
+          <div class="meta"><span>⏱ 20 horas</span><span>💻 En línea o presencial</span></div>
+          <p class="costo">Consulta costo</p>
+          <div class="acciones">
+            <a href="#contacto" class="btn btn-ghost btn-sm">Más información</a>
+            <a class="btn btn-inscribir btn-sm btn-checkout" data-checkout="https://mpago.la/PLACEHOLDER-modelos-negocio" data-prog="Diseño de Modelos de Negocio">Inscribirme</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="tarjeta-prog prog" data-tipo="cur">
+        <div class="barra barra-cur"></div>
+        <div class="cuerpo">
+          <span class="etiqueta-tipo et-cur">Curso / Taller</span>
+          <h4>Prevención de la violencia digital</h4>
+          <p class="depto">Ciencias Administrativas y Negocios</p>
+          <div class="meta"><span>⏱ 20 horas</span><span>🔁 Presencial y en línea (50/50)</span></div>
+          <p class="costo">Consulta costo</p>
+          <div class="acciones">
+            <a href="#contacto" class="btn btn-ghost btn-sm">Más información</a>
+            <a class="btn btn-inscribir btn-sm btn-checkout" data-checkout="https://mpago.la/PLACEHOLDER-violencia-digital" data-prog="Prevención de la violencia digital">Inscribirme</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="tarjeta-prog prog" data-tipo="cur">
+        <div class="barra barra-cur"></div>
+        <div class="cuerpo">
+          <span class="etiqueta-tipo et-cur">Curso / Taller</span>
+          <h4>Capacitación integral en seguridad social para Emprendedores</h4>
+          <p class="depto">Ciencias Administrativas y Negocios</p>
+          <div class="meta"><span>⏱ 10 horas</span><span>🏛 Presencial</span></div>
+          <p class="costo">Consulta costo</p>
+          <div class="acciones">
+            <a href="#contacto" class="btn btn-ghost btn-sm">Más información</a>
+            <a class="btn btn-inscribir btn-sm btn-checkout" data-checkout="https://mpago.la/PLACEHOLDER-seguridad-social" data-prog="Capacitación integral en seguridad social para Emprendedores">Inscribirme</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="tarjeta-prog prog" data-tipo="cur">
+        <div class="barra barra-cur"></div>
+        <div class="cuerpo">
+          <span class="etiqueta-tipo et-cur">Curso / Taller</span>
+          <h4>Ley Federal del Trabajo para Emprendedores</h4>
+          <p class="depto">Ciencias Administrativas y Negocios</p>
+          <div class="meta"><span>⏱ 10 horas</span><span>🏛 Presencial</span></div>
+          <p class="costo">Consulta costo</p>
+          <div class="acciones">
+            <a href="#contacto" class="btn btn-ghost btn-sm">Más información</a>
+            <a class="btn btn-inscribir btn-sm btn-checkout" data-checkout="https://mpago.la/PLACEHOLDER-ley-federal-trabajo" data-prog="Ley Federal del Trabajo para Emprendedores">Inscribirme</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="tarjeta-prog prog" data-tipo="cur">
+        <div class="barra barra-cur"></div>
+        <div class="cuerpo">
+          <span class="etiqueta-tipo et-cur">Curso / Taller</span>
+          <h4>Flujo de Efectivo para Emprendedores</h4>
+          <p class="depto">Ciencias Administrativas y Negocios</p>
+          <div class="meta"><span>⏱ 6 horas</span><span>🏛 Presencial</span></div>
+          <p class="costo">Consulta costo</p>
+          <div class="acciones">
+            <a href="#contacto" class="btn btn-ghost btn-sm">Más información</a>
+            <a class="btn btn-inscribir btn-sm btn-checkout" data-checkout="https://mpago.la/PLACEHOLDER-flujo-efectivo" data-prog="Flujo de Efectivo para Emprendedores">Inscribirme</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="tarjeta-prog prog" data-tipo="cur">
+        <div class="barra barra-cur"></div>
+        <div class="cuerpo">
+          <span class="etiqueta-tipo et-cur">Curso / Taller</span>
+          <h4>Pagos provisionales SAT · Personas físicas</h4>
+          <p class="depto">Ciencias Administrativas y Negocios</p>
+          <div class="meta"><span>⏱ 6 horas</span><span>🏛 Presencial</span></div>
+          <p class="costo">Consulta costo</p>
+          <div class="acciones">
+            <a href="#contacto" class="btn btn-ghost btn-sm">Más información</a>
+            <a class="btn btn-inscribir btn-sm btn-checkout" data-checkout="https://mpago.la/PLACEHOLDER-pagos-provisionales" data-prog="Pagos provisionales SAT · Personas físicas">Inscribirme</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="tarjeta-prog prog" data-tipo="cur">
+        <div class="barra barra-cur"></div>
+        <div class="cuerpo">
+          <span class="etiqueta-tipo et-cur">Curso / Taller</span>
+          <h4>Régimen de Confianza (RESICO) para Personas Físicas</h4>
+          <p class="depto">Ciencias Administrativas y Negocios</p>
+          <div class="meta"><span>⏱ 5 horas</span><span>🏛 Presencial</span></div>
+          <p class="costo">Consulta costo</p>
+          <div class="acciones">
+            <a href="#contacto" class="btn btn-ghost btn-sm">Más información</a>
+            <a class="btn btn-inscribir btn-sm btn-checkout" data-checkout="https://mpago.la/PLACEHOLDER-resico" data-prog="Régimen de Confianza (RESICO) para Personas Físicas">Inscribirme</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="tarjeta-prog prog" data-tipo="cur">
+        <div class="barra barra-cur"></div>
+        <div class="cuerpo">
+          <span class="etiqueta-tipo et-cur">Curso / Taller</span>
+          <h4>Elaboración de CFDI</h4>
+          <p class="depto">Ciencias Administrativas y Negocios</p>
+          <div class="meta"><span>⏱ 5 horas</span><span>🏛 Presencial</span></div>
+          <p class="costo">Consulta costo</p>
+          <div class="acciones">
+            <a href="#contacto" class="btn btn-ghost btn-sm">Más información</a>
+            <a class="btn btn-inscribir btn-sm btn-checkout" data-checkout="https://mpago.la/PLACEHOLDER-cfdi" data-prog="Elaboración de CFDI">Inscribirme</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="tarjeta-prog prog" data-tipo="cur">
+        <div class="barra barra-cur"></div>
+        <div class="cuerpo">
+          <span class="etiqueta-tipo et-cur">Curso / Taller</span>
+          <h4>Indicadores Básicos para Medir la Rentabilidad del Negocio</h4>
+          <p class="depto">Ciencias Administrativas y Negocios</p>
+          <div class="meta"><span>⏱ 5 horas</span><span>🏛 Presencial</span></div>
+          <p class="costo">Consulta costo</p>
+          <div class="acciones">
+            <a href="#contacto" class="btn btn-ghost btn-sm">Más información</a>
+            <a class="btn btn-inscribir btn-sm btn-checkout" data-checkout="https://mpago.la/PLACEHOLDER-indicadores-rentabilidad" data-prog="Indicadores Básicos para Medir la Rentabilidad del Negocio">Inscribirme</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="tarjeta-prog prog" data-tipo="cur">
+        <div class="barra barra-cur"></div>
+        <div class="cuerpo">
+          <span class="etiqueta-tipo et-cur">Curso / Taller</span>
+          <h4>La importancia de la formalidad fiscal</h4>
+          <p class="depto">Ciencias Administrativas y Negocios</p>
+          <div class="meta"><span>⏱ 4 horas</span><span>🏛 Presencial</span></div>
+          <p class="costo">Consulta costo</p>
+          <div class="acciones">
+            <a href="#contacto" class="btn btn-ghost btn-sm">Más información</a>
+            <a class="btn btn-inscribir btn-sm btn-checkout" data-checkout="https://mpago.la/PLACEHOLDER-formalidad-fiscal" data-prog="La importancia de la formalidad fiscal">Inscribirme</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="tarjeta-prog prog" data-tipo="cur">
+        <div class="barra barra-cur"></div>
+        <div class="cuerpo">
+          <span class="etiqueta-tipo et-cur">Curso / Taller</span>
+          <h4>Opciones de Financiamiento y Ahorro para Emprendedores</h4>
+          <p class="depto">Ciencias Administrativas y Negocios</p>
+          <div class="meta"><span>⏱ 4 horas</span><span>🏛 Presencial</span></div>
+          <p class="costo">Consulta costo</p>
+          <div class="acciones">
+            <a href="#contacto" class="btn btn-ghost btn-sm">Más información</a>
+            <a class="btn btn-inscribir btn-sm btn-checkout" data-checkout="https://mpago.la/PLACEHOLDER-financiamiento-ahorro" data-prog="Opciones de Financiamiento y Ahorro para Emprendedores">Inscribirme</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- ===== CERTIFICACIONES CONOCER ===== -->
+      <div class="grupo-titulo grupo" data-grupo="con"><h3>Certificaciones CONOCER</h3><div class="linea"></div></div>
+
+      <article class="tarjeta-prog prog" data-tipo="con">
+        <div class="barra barra-con"></div>
+        <div class="cuerpo">
+          <span class="etiqueta-tipo et-con">Certificación CONOCER</span>
+          <h4>EC0076 — Evaluación de competencia de candidatos</h4>
+          <p class="depto">Estándar de competencia oficial</p>
+          <p class="costo">$5,000 <small>Alineación $2,000 + evaluación $2,000 + certificado $1,000</small></p>
+          <p class="msi">3 meses sin intereses disponibles</p>
+          <div class="acciones">
+            <a href="#contacto" class="btn btn-ghost btn-sm">Más información</a>
+            <a class="btn btn-inscribir btn-sm btn-checkout" data-checkout="https://mpago.la/PLACEHOLDER-ec0076" data-prog="EC0076 — Evaluación de competencia de candidatos">Inscribirme</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="tarjeta-prog prog" data-tipo="con">
+        <div class="barra barra-con"></div>
+        <div class="cuerpo">
+          <span class="etiqueta-tipo et-con">Certificación CONOCER</span>
+          <h4>EC0993 — Creación de negocios con propuesta de valor sostenible</h4>
+          <p class="depto">Estándar de competencia oficial</p>
+          <p class="costo">$5,000 <small>Alineación $2,000 + evaluación $2,000 + certificado $1,000</small></p>
+          <p class="msi">3 meses sin intereses disponibles</p>
+          <div class="acciones">
+            <a href="#contacto" class="btn btn-ghost btn-sm">Más información</a>
+            <a class="btn btn-inscribir btn-sm btn-checkout" data-checkout="https://mpago.la/PLACEHOLDER-ec0993" data-prog="EC0993 — Creación de negocios con propuesta de valor sostenible">Inscribirme</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="tarjeta-prog prog" data-tipo="con">
+        <div class="barra barra-con"></div>
+        <div class="cuerpo">
+          <span class="etiqueta-tipo et-con">Certificación CONOCER</span>
+          <h4>EC0566 — Prestación de servicios de consultoría de negocios</h4>
+          <p class="depto">Estándar de competencia oficial</p>
+          <p class="costo">$5,000 <small>Alineación $2,000 + evaluación $2,000 + certificado $1,000</small></p>
+          <p class="msi">3 meses sin intereses disponibles</p>
+          <div class="acciones">
+            <a href="#contacto" class="btn btn-ghost btn-sm">Más información</a>
+            <a class="btn btn-inscribir btn-sm btn-checkout" data-checkout="https://mpago.la/PLACEHOLDER-ec0566" data-prog="EC0566 — Prestación de servicios de consultoría de negocios">Inscribirme</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+    <p id="sinResultados" class="oculto" style="text-align:center;color:#777;margin-top:20px">No se encontraron programas con ese criterio.</p>
+  </div>
+</section>
+
+<!-- ===== 8. TESTIMONIOS ===== -->
+<section class="bloque testimonios">
+  <div class="contenedor">
+    <div class="encabezado-seccion">
+      <h2>Historias que <span class="dorado">inspiran</span></h2>
+      <p>Profesionistas y emprendedores que ya dieron el siguiente paso.</p>
+    </div>
+    <div class="grid-test">
+      <div class="tarjeta-test">
+        <div class="estrellas">★★★★★</div>
+        <p class="cita">"Espacio reservado para el testimonio del egresado. Aquí irá una experiencia real cuando esté disponible."</p>
+        <div class="persona"><div class="foto-placeholder" aria-hidden="true">?</div><div class="datos"><strong>Nombre Apellido</strong><span>Programa cursado</span></div></div>
+      </div>
+      <div class="tarjeta-test">
+        <div class="estrellas">★★★★★</div>
+        <p class="cita">"Espacio reservado para el testimonio del egresado. Aquí irá una experiencia real cuando esté disponible."</p>
+        <div class="persona"><div class="foto-placeholder" aria-hidden="true">?</div><div class="datos"><strong>Nombre Apellido</strong><span>Programa cursado</span></div></div>
+      </div>
+      <div class="tarjeta-test">
+        <div class="estrellas">★★★★★</div>
+        <p class="cita">"Espacio reservado para el testimonio del egresado. Aquí irá una experiencia real cuando esté disponible."</p>
+        <div class="persona"><div class="foto-placeholder" aria-hidden="true">?</div><div class="datos"><strong>Nombre Apellido</strong><span>Programa cursado</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 9. EMPRESAS ===== -->
+<section class="bloque empresas" id="empresas">
+  <div class="contenedor empresas-grid">
+    <div>
+      <h2>Soluciones de capacitación <span class="dorado">a la medida</span></h2>
+      <p class="lead">Diseñamos programas para tu equipo, alineados a los objetivos de tu organización, con el respaldo académico de la UQRoo.</p>
+      <ul class="ventajas">
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12l4 4 10-10" stroke="#E8B923" stroke-width="2.4"/></svg> Gestión pública</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12l4 4 10-10" stroke="#E8B923" stroke-width="2.4"/></svg> Liderazgo y equipos</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12l4 4 10-10" stroke="#E8B923" stroke-width="2.4"/></svg> Cumplimiento normativo</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12l4 4 10-10" stroke="#E8B923" stroke-width="2.4"/></svg> Habilidades técnicas</li>
+      </ul>
+      <a href="#contacto" class="btn">Solicitar propuesta</a>
+    </div>
+    <div class="form-lateral" style="border-top-color:var(--verde-bosque)">
+      <h3>Cuéntanos sobre tu equipo</h3>
+      <p class="intro-form">Te preparamos una propuesta sin compromiso.</p>
+      <form onsubmit="event.preventDefault(); this.querySelector('.exito').style.display='block';">
+        <div class="campo"><label for="e-empresa">Empresa</label><input type="text" id="e-empresa" placeholder="Nombre de tu empresa" required></div>
+        <div class="campo"><label for="e-correo">Correo de contacto</label><input type="email" id="e-correo" placeholder="contacto@empresa.com" required></div>
+        <button type="submit" class="btn btn-bloque">Solicitar propuesta</button>
+        <p class="exito">¡Gracias! Un asesor corporativo te contactará.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 10. DESCARGA CATÁLOGO ===== -->
+<section class="bloque conversion" id="contacto">
+  <div class="contenedor">
+    <div class="caja-descarga">
+      <h2>Descarga el <span class="dorado">catálogo</span></h2>
+      <p>Déjanos tu correo y recibe el catálogo completo con programas, fechas y costos. También te enviaremos nuestro boletín con nuevas fechas y promociones.</p>
+      <form class="form-inline" onsubmit="event.preventDefault(); this.querySelector('.exito').style.display='block';">
+        <input type="text" placeholder="Nombre" aria-label="Nombre" required>
+        <input type="email" placeholder="Tu correo electrónico" aria-label="Correo electrónico" required>
+        <button type="submit" class="btn">Descargar catálogo</button>
+        <p class="exito" style="flex-basis:100%">¡Gracias! Revisa tu correo, te enviamos el catálogo.</p>
+      </form>
+      <p class="microcopy">Sin spam. Puedes darte de baja del boletín cuando quieras.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 11. FOOTER ===== -->
+<footer>
+  <div class="contenedor">
+    <div class="footer-grid">
+      <div>
+        <div class="marca" style="margin-bottom:14px">
+          <span class="marca-texto">Impulsa UQRoo</span>
+        </div>
+        <p>Diplomados, cursos, talleres y certificaciones para profesionistas y emprendedores que quieren crecer sin detener su carrera.</p>
+        <div class="redes">
+          <a href="#" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="#E8B923"><path d="M13 22v-8h3l.5-3.5H13V8.2c0-1 .3-1.7 1.8-1.7H17V3.3C16.5 3.2 15.3 3 14 3c-2.8 0-4.7 1.7-4.7 4.8V10.5H6V14h3.3v8H13z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="#E8B923" stroke-width="1.8"/><circle cx="12" cy="12" r="4" stroke="#E8B923" stroke-width="1.8"/><circle cx="17.5" cy="6.5" r="1.2" fill="#E8B923"/></svg></a>
+          <a href="https://wa.me/52998XXXXXXX?text=Hola%2C%20quiero%20informes%20de%20un%20diplomado" aria-label="WhatsApp"><svg width="16" height="16" viewBox="0 0 24 24" fill="#E8B923"><path d="M12 2a10 10 0 00-8.5 15.2L2 22l4.9-1.3A10 10 0 1012 2zm5.3 14.1c-.2.6-1.2 1.1-1.7 1.2-.4.1-1 .1-1.6-.1-.4-.1-.9-.3-1.5-.5-2.6-1.1-4.3-3.8-4.4-4-.1-.2-1-1.4-1-2.6s.6-1.8.9-2.1c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.7 1.7c.1.1.1.3 0 .5l-.3.5-.3.3c-.1.1-.3.3-.1.6.1.3.7 1.1 1.4 1.8.9.8 1.7 1 2 1.2.2.1.4.1.5-.1l.6-.8c.2-.2.3-.2.6-.1l1.6.8c.3.1.4.2.5.3.1.2.1.6-.1 1.1z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Programas</h4>
+        <ul>
+          <li><a href="#diplomados-grupo">Diplomados</a></li>
+          <li><a href="#oferta">Cursos y talleres</a></li>
+          <li><a href="#oferta">Certificaciones CONOCER</a></li>
+          <li><a href="#empresas">Para empresas</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Enlaces</h4>
+        <ul>
+          <li><a href="#oferta">Oferta académica</a></li>
+          <li><a href="#contacto">Descargar catálogo</a></li>
+          <li><a href="#asesoria">Solicitar asesoría</a></li>
+          <li><a href="#contacto">Solicita informes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li>Cancún, Quintana Roo</li>
+          <li><a href="mailto:stie-dcm-can@uqroo.edu.mx">stie-dcm-can@uqroo.edu.mx</a></li>
+          <li><a href="tel:+529980000000">998 000 0000</a></li>
+          <li>Lun a Vie · 9:00–18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-aval">
+      <strong>Avalado por la Universidad Autónoma del Estado de Quintana Roo</strong>
+    </div>
+    <p class="legal">© 2026 Impulsa UQRoo. Todos los derechos reservados. · <a href="#">Aviso de privacidad</a></p>
+  </div>
+</footer>
+
+<!-- ===== 12. WHATSAPP FLOTANTE ===== -->
+<a class="wa-flotante" href="https://wa.me/52998XXXXXXX?text=Hola%2C%20quiero%20informes%20de%20un%20diplomado" aria-label="Escríbenos por WhatsApp" target="_blank" rel="noopener">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 00-8.5 15.2L2 22l4.9-1.3A10 10 0 1012 2zm5.3 14.1c-.2.6-1.2 1.1-1.7 1.2-.4.1-1 .1-1.6-.1-.4-.1-.9-.3-1.5-.5-2.6-1.1-4.3-3.8-4.4-4-.1-.2-1-1.4-1-2.6s.6-1.8.9-2.1c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.7 1.7c.1.1.1.3 0 .5l-.3.5-.3.3c-.1.1-.3.3-.1.6.1.3.7 1.1 1.4 1.8.9.8 1.7 1 2 1.2.2.1.4.1.5-.1l.6-.8c.2-.2.3-.2.6-.1l1.6.8c.3.1.4.2.5.3.1.2.1.6-.1 1.1z"/></svg>
+</a>
+
+<!-- ===== MODAL PORTAL DE ALUMNOS ===== -->
+<div class="modal-overlay" id="modalLogin" role="dialog" aria-modal="true" aria-labelledby="loginTitulo" onclick="clicFuera(event)">
+  <div class="modal-login">
+    <button class="modal-cerrar" aria-label="Cerrar" onclick="cerrarLogin()">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M6 6l12 12M18 6L6 18" stroke="#2B2B2B" stroke-width="2"/></svg>
+    </button>
+
+    <!-- Columna branding -->
+    <div class="login-brand">
+      <h2>Portal de Alumnos</h2>
+      <p class="marca-sub">Impulsa UQRoo Cancún</p>
+      <p class="aval">Avalado por la Universidad Autónoma del Estado de Quintana Roo</p>
+    </div>
+
+    <!-- Columna formulario -->
+    <div class="login-form">
+      <h1 id="loginTitulo">Inicia sesión</h1>
+      <p class="sub-form">Accede a tus cursos, materiales y calificaciones</p>
+
+      <div class="aviso-portal" id="avisoPortal" role="alert">
+        El portal de alumnos estará disponible próximamente. Si ya eres alumno, escríbenos por WhatsApp para asistencia.
+        <br>
+        <a class="btn" href="https://wa.me/52998XXXXXXX?text=Hola%2C%20quiero%20informes%20de%20un%20diplomado" target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="#0F3D24"><path d="M12 2a10 10 0 00-8.5 15.2L2 22l4.9-1.3A10 10 0 1012 2zm5.3 14.1c-.2.6-1.2 1.1-1.7 1.2-.4.1-1 .1-1.6-.1-.4-.1-.9-.3-1.5-.5-2.6-1.1-4.3-3.8-4.4-4-.1-.2-1-1.4-1-2.6s.6-1.8.9-2.1c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.7 1.7c.1.1.1.3 0 .5l-.3.5-.3.3c-.1.1-.3.3-.1.6.1.3.7 1.1 1.4 1.8.9.8 1.7 1 2 1.2.2.1.4.1.5-.1l.6-.8c.2-.2.3-.2.6-.1l1.6.8c.3.1.4.2.5.3.1.2.1.6-.1 1.1z"/></svg>
+          Abrir WhatsApp
+        </a>
+      </div>
+
+      <form id="formLogin" onsubmit="return enviarLogin(event)" novalidate>
+        <div class="campo" id="campoCorreo">
+          <label for="loginCorreo">Correo electrónico</label>
+          <input type="email" id="loginCorreo" autocomplete="email" placeholder="tucorreo@ejemplo.com" required>
+          <p class="error-msg" id="errCorreo">Ingresa un correo electrónico válido.</p>
+        </div>
+        <div class="campo campo-pass" id="campoPass">
+          <label for="loginPass">Contraseña</label>
+          <input type="password" id="loginPass" autocomplete="current-password" placeholder="Tu contraseña" required>
+          <button type="button" class="toggle-ojo" aria-label="Mostrar u ocultar contraseña" onclick="toggleOjo(this)">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.8"/></svg>
+          </button>
+          <p class="error-msg" id="errPass">La contraseña debe tener al menos 8 caracteres.</p>
+        </div>
+
+        <div class="fila-opciones">
+          <label class="recordarme"><input type="checkbox" id="recordarme"> Recordarme</label>
+          <a href="#" class="link-dorado" onclick="event.preventDefault()">¿Olvidaste tu contraseña?</a>
+        </div>
+
+        <button type="submit" class="btn btn-bloque">Iniciar sesión</button>
+
+        <div class="separador">o continúa con</div>
+
+        <button type="button" class="btn-social" onclick="irAlPortal()">
+          <svg width="18" height="18" viewBox="0 0 24 24"><path fill="#4285F4" d="M23 12.3c0-.8-.1-1.6-.2-2.3H12v4.5h6.2c-.3 1.4-1.1 2.6-2.3 3.4v2.8h3.7c2.2-2 3.4-5 3.4-8.4z"/><path fill="#34A853" d="M12 24c3.1 0 5.7-1 7.6-2.8l-3.7-2.8c-1 .7-2.3 1.1-3.9 1.1-3 0-5.5-2-6.4-4.7H1.8v2.9C3.7 21.4 7.5 24 12 24z"/><path fill="#FBBC05" d="M5.6 14.8c-.2-.7-.4-1.4-.4-2.2s.1-1.5.4-2.2V7.5H1.8C1 9 .6 10.5.6 12.6s.4 3.6 1.2 5.1l3.8-2.9z"/><path fill="#EA4335" d="M12 4.8c1.7 0 3.2.6 4.4 1.7l3.3-3.3C17.7 1.2 15.1 0 12 0 7.5 0 3.7 2.6 1.8 6.5l3.8 2.9C6.5 6.7 9 4.8 12 4.8z"/></svg>
+          Continuar con Google
+        </button>
+        <button type="button" class="btn-social" onclick="irAlPortal()">
+          <svg width="18" height="18" viewBox="0 0 24 24"><path fill="#F25022" d="M2 2h9.5v9.5H2z"/><path fill="#7FBA00" d="M12.5 2H22v9.5h-9.5z"/><path fill="#00A4EF" d="M2 12.5h9.5V22H2z"/><path fill="#FFB900" d="M12.5 12.5H22V22h-9.5z"/></svg>
+          Continuar con Microsoft
+        </button>
+
+        <p class="login-pie">¿Aún no eres alumno? <a href="#" class="link-dorado" onclick="irAInformes(event)">Solicita informes</a> de nuestros programas</p>
+      </form>
+    </div>
+  </div>
+</div>
+
+<script>
+  // ============================================================
+  //  CONFIGURACIÓN  ·  Edita estos valores con tus datos reales
+  // ============================================================
+  // Portal externo de alumnos (LMS). Ej: Google Classroom o Thinkific.
+  var PORTAL_ALUMNOS = "https://miplataforma.thinkific.com"; // o "https://classroom.google.com"
+  // Número de WhatsApp (formato internacional, sin +, sin espacios).
+  var WHATSAPP_NUM = "52998XXXXXXX";
+  var WHATSAPP_TXT = "Hola%2C%20quiero%20informes%20de%20un%20diplomado";
+  // Fecha objetivo del próximo inicio (contador regresivo). Formato: AAAA-MM-DD HH:MM
+  var PROXIMO_INICIO = "2026-08-04 08:00";
+  var PROXIMO_INICIO_TEXTO = "4 de agosto de 2026";
+
+  // ===== Captura de lead (formulario del hero) =====
+  function enviarLead(e){
+    e.preventDefault();
+    var form=document.getElementById('formLead');
+    if(!form.checkValidity()){form.reportValidity();return false;}
+    var datos={
+      nombre:form.nombre.value.trim(),
+      correo:form.correo.value.trim(),
+      telefono:form.telefono.value.trim(),
+      programa:form.programa.value
+    };
+    // 1) Dispara conversión en GA4, Meta y TikTok
+    trackConversion('generate_lead',{fbEvent:'Lead',ttEvent:'SubmitForm',programa:datos.programa});
+    // 2) Guarda el lead en el backend (endpoint placeholder)
+    var irAGracias=function(){window.location.href='gracias.html';};
+    try{
+      fetch('/api/lead',{
+        method:'POST',
+        headers:{'Content-Type':'application/json'},
+        body:JSON.stringify(datos)
+      }).then(irAGracias).catch(irAGracias);
+    }catch(err){irAGracias();}
+    // 3) Fallback: redirige aunque el fetch tarde
+    setTimeout(irAGracias,1200);
+    return false;
+  }
+
+  // ===== Contador regresivo al próximo inicio =====
+  (function(){
+    var f=document.getElementById('fechaInicio');
+    if(f) f.textContent=PROXIMO_INICIO_TEXTO;
+    var destino=new Date(PROXIMO_INICIO.replace(' ','T')).getTime();
+    function dos(n){return n<10?'0'+n:''+n;}
+    function tick(){
+      var t=destino-Date.now();
+      if(t<0) t=0;
+      var d=Math.floor(t/86400000);
+      var h=Math.floor(t%86400000/3600000);
+      var m=Math.floor(t%3600000/60000);
+      var s=Math.floor(t%60000/1000);
+      var e=document.getElementById('cd-dias'); if(!e) return;
+      e.textContent=dos(d);
+      document.getElementById('cd-horas').textContent=dos(h);
+      document.getElementById('cd-min').textContent=dos(m);
+      document.getElementById('cd-seg').textContent=dos(s);
+    }
+    tick(); setInterval(tick,1000);
+  })();
+
+  // ===== Botones "Inscribirme" (checkout externo) =====
+  // Delegación: cualquier .btn-checkout dispara conversión y abre el link de pago.
+  document.addEventListener('click',function(e){
+    var b=e.target.closest('.btn-checkout');
+    if(!b) return;
+    e.preventDefault();
+    var url=b.getAttribute('data-checkout');
+    var prog=b.getAttribute('data-prog')||'';
+    trackConversion('begin_checkout',{fbEvent:'InitiateCheckout',ttEvent:'ClickButton',programa:prog});
+    if(url) window.open(url,'_blank','noopener');
+  });
+
+  // ===== WhatsApp: dispara conversión al hacer clic =====
+  document.addEventListener('click',function(e){
+    var w=e.target.closest('.wa-flotante');
+    if(!w) return;
+    trackConversion('contact',{fbEvent:'Contact',ttEvent:'Contact',canal:'whatsapp'});
+  });
+
+  // ===== Modal portal de alumnos =====
+  var _prevFoco=null;
+  function abrirLogin(){
+    _prevFoco=document.activeElement;
+    var m=document.getElementById('modalLogin');
+    m.classList.add('abierto');
+    document.body.style.overflow='hidden';
+    setTimeout(function(){document.getElementById('loginCorreo').focus()},50);
+  }
+  function cerrarLogin(){
+    document.getElementById('modalLogin').classList.remove('abierto');
+    document.body.style.overflow='';
+    document.getElementById('avisoPortal').classList.remove('visible');
+    if(_prevFoco) _prevFoco.focus();
+  }
+  function clicFuera(e){if(e.target.id==='modalLogin') cerrarLogin()}
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&document.getElementById('modalLogin').classList.contains('abierto')) cerrarLogin();
+  });
+  function toggleOjo(btn){
+    var inp=document.getElementById('loginPass');
+    inp.type=inp.type==='password'?'text':'password';
+  }
+  function mostrarAviso(){document.getElementById('avisoPortal').classList.add('visible')}
+  function irAInformes(e){
+    e.preventDefault();
+    cerrarLogin();
+    document.getElementById('asesoria').scrollIntoView({behavior:'smooth'});
+  }
+  function enviarLogin(e){
+    e.preventDefault();
+    var correo=document.getElementById('loginCorreo');
+    var pass=document.getElementById('loginPass');
+    var cCorreo=document.getElementById('campoCorreo');
+    var cPass=document.getElementById('campoPass');
+    var ok=true;
+    var reCorreo=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if(!reCorreo.test(correo.value.trim())){cCorreo.classList.add('invalido');ok=false}else{cCorreo.classList.remove('invalido')}
+    if(pass.value.length<8){cPass.classList.add('invalido');ok=false}else{cPass.classList.remove('invalido')}
+    // Al validar, redirige al portal externo de alumnos (LMS).
+    // Reemplaza PORTAL_ALUMNOS con tu plataforma real.
+    if(ok) window.location.href = PORTAL_ALUMNOS;
+    return false;
+  }
+  // Botones sociales también llevan al portal externo
+  function irAlPortal(){ window.location.href = PORTAL_ALUMNOS; }
+
+  // Menú desplegable (escritorio)
+  function toggleMenu(id){
+    var el=document.getElementById(id);
+    var abierto=el.classList.contains('abierto');
+    document.querySelectorAll('.nav-item').forEach(function(n){n.classList.remove('abierto')});
+    if(!abierto) el.classList.add('abierto');
+  }
+  document.addEventListener('click',function(e){
+    if(!e.target.closest('.nav-item')) document.querySelectorAll('.nav-item').forEach(function(n){n.classList.remove('abierto')});
+  });
+
+  // Menú móvil
+  function toggleMovil(){document.getElementById('menuMovil').classList.toggle('abierto')}
+
+  // Filtro de oferta
+  function filtrar(tipo,btn){
+    document.querySelectorAll('.filtro-btn').forEach(function(b){b.classList.remove('activo')});
+    btn.classList.add('activo');
+    var visibles=0;
+    document.querySelectorAll('.prog').forEach(function(card){
+      var mostrar=(tipo==='todos'||card.dataset.tipo===tipo);
+      card.classList.toggle('oculto',!mostrar);
+      if(mostrar) visibles++;
+    });
+    // Títulos de grupo solo en vista "Todos"
+    document.querySelectorAll('.grupo').forEach(function(g){
+      g.classList.toggle('oculto',tipo!=='todos');
+    });
+    document.getElementById('sinResultados').classList.toggle('oculto',visibles>0);
+  }
+
+  // Buscador simple: filtra tarjetas por texto
+  function buscarPrograma(e){
+    e.preventDefault();
+    var q=document.getElementById('buscadorInput').value.trim().toLowerCase();
+    document.querySelectorAll('.filtro-btn').forEach(function(b){b.classList.remove('activo')});
+    document.querySelector('.filtro-btn[data-filtro="todos"]').classList.add('activo');
+    var visibles=0;
+    document.querySelectorAll('.prog').forEach(function(card){
+      var txt=card.textContent.toLowerCase();
+      var mostrar=q===''||txt.indexOf(q)>-1;
+      card.classList.toggle('oculto',!mostrar);
+      if(mostrar) visibles++;
+    });
+    document.querySelectorAll('.grupo').forEach(function(g){g.classList.toggle('oculto',q!=='')});
+    document.getElementById('sinResultados').classList.toggle('oculto',visibles>0);
+    document.getElementById('oferta').scrollIntoView({behavior:'smooth'});
+    return false;
+  }
+</script>
+
+</body>
+</html>
